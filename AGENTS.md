@@ -2,11 +2,11 @@
 
 ## Estrutura e organização
 
-Este repositório contém aulas introdutórias de JavaScript e anotações de estudo. Cada diretório `aulaNN/` contém uma aula independente: o arquivo `index.html` carrega o `aula.js` da mesma pasta. Crie novas aulas seguindo esse padrão de nomes. A pasta `EloqueResumo/` reúne resumos do livro; o arquivo `cap1` contém as anotações originais do primeiro capítulo e `README.md` apresenta sua versão em Markdown. Não há diretórios separados para testes ou recursos visuais.
+Este repositório contém aulas introdutórias de JavaScript e anotações de estudo. Cada diretório `NN-assunto/` contém uma aula independente: o arquivo `index.html` carrega o `aula.js` da mesma pasta. Crie novas aulas seguindo esse padrão de nomes. A pasta `EloqueResumo/` reúne resumos do livro; o arquivo `cap1` contém as anotações originais do primeiro capítulo e `README.md` apresenta sua versão em Markdown. Não há diretórios separados para testes ou recursos visuais.
 
 ## Comandos de desenvolvimento
 
-Não há gerenciador de pacotes, etapa de compilação ou servidor de desenvolvimento configurado. Abra o `index.html` da aula no navegador e use o console das ferramentas de desenvolvedor para acompanhar a saída. Por exemplo, abra `aula04/index.html` para estudar operadores aritméticos. Se o Node.js estiver instalado, execute `node aula04/aula.js` para rodar esse exemplo no terminal. Após alterar uma aula, verifique se há erros no console do navegador.
+Não há gerenciador de pacotes, etapa de compilação ou servidor de desenvolvimento configurado. Abra o `index.html` da aula no navegador e use o console das ferramentas de desenvolvedor para acompanhar a saída. Por exemplo, abra `04-operadores-aritmeticos/index.html` para estudar operadores aritméticos. Se o Node.js estiver instalado, execute `node 04-operadores-aritmeticos/aula.js` para rodar esse exemplo no terminal. Após alterar uma aula, verifique se há erros no console do navegador.
 
 ## Estilo de código e nomes
 

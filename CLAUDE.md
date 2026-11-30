@@ -8,16 +8,16 @@ Repositório de estudo de JavaScript (em português): aulas de um curso do YouTu
 
 ## Executar uma aula
 
-- Navegador: abra `aulaNN/index.html` e acompanhe a saída no console das ferramentas de desenvolvedor.
-- Node (se instalado): `node aulaNN/aula.js`. Funciona para código sem DOM.
+- Navegador: abra `NN-assunto/index.html` e acompanhe a saída no console das ferramentas de desenvolvedor.
+- Node (se instalado): `node NN-assunto/aula.js`. Funciona para código sem DOM.
 - Não há como rodar "um teste": a verificação é comparar a saída do console com os comentários da aula.
 
 ## Estrutura
 
-- `aulaNN/` é independente, sem código compartilhado entre aulas. Cada uma tem `index.html` e um script JS.
-- A numeração tem lacunas (não existem `aula07`, `aula09`, `aula13`). Não renumere nem preencha as lacunas.
-- Só o `aula01/index.html` tem conteúdo (esqueleto HTML5 com `<script src="aula.js">` no fim do `<body>`). Nos demais, o `index.html` está vazio. Se precisar abri-los no navegador, copie o esqueleto de `aula01`.
-- Exceção de nome: `aula15/` usa `aula15.js` em vez de `aula.js`. Em novas aulas use `aula.js` e mantenha o `<script>` apontando para o arquivo da própria pasta.
+- `NN-assunto/` é independente, sem código compartilhado entre aulas. Cada uma tem `index.html` e um script JS.
+- A numeração tem lacunas (não existem as aulas 07, 09 e 13). Não renumere nem preencha as lacunas.
+- Só o `01-ola-mundo/index.html` tem conteúdo (esqueleto HTML5 com `<script src="aula.js">` no fim do `<body>`). Nos demais, o `index.html` está vazio. Se precisar abri-los no navegador, copie o esqueleto de `01-ola-mundo`.
+- Exceção de nome: `15-switch/` usa `aula15.js` em vez de `aula.js`. Em novas aulas use `aula.js` e mantenha o `<script>` apontando para o arquivo da própria pasta.
 - `EloqueResumo/`: `cap1` são as anotações originais do capítulo 1 e `README.md` é a versão em Markdown.
 - O `README.md` da raiz é a apresentação pessoal do estudo (tópicos e referências).
 
