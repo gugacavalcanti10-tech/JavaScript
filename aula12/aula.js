@@ -46,6 +46,6 @@ let numeros = [10, 50, 30, 80];
 console.log(Math.max(...numeros)); // 80
 console.log(Math.min(...numeros)); // 10
 
-//Nesse caso essa sintaxe, em uma situação coma anterior, permiti expanndir os valores que compõem
+//Nesse caso essa sintaxe, em uma situação como anterior, permiti expandir os valores que compõem
 // o array, e assim permitir com que eles sejam comparados individualmente.
 
